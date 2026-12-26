@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.svg)
+![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/Mnlk-kk/one-line-ramen-recipe-Public/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/Mnlk-kk/one-line-ramen-recipe-Public/reward.svg)
+
+Bounty: https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636
+
 # One-Line Recipe for the Perfect Bowl of Ramen
 
 Entry for the make.fun bounty "One-Line Recipe for the Perfect Bowl of Ramen": https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636
